@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#24102e"><meta name="robots" content="noindex,nofollow"><meta name="description" content="A little Christmas gift, made with love."><title>To {{RECIPIENT}}, With Love ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true" id="sky"></div>
+<main>
+<section class="hero" id="top">
+<span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span><span class="sparkle s4">✦</span><span class="sparkle s5">✧</span><span class="sparkle s6">✧</span>
+<div class="hero-content">
+<p class="ornament" aria-hidden="true">✧ ♡ ✧</p>
+<p class="eyebrow">A little Christmas gift from {{SENDER}}</p>
+<h1>To {{RECIPIENT}}<span style="font-size:.55em;vertical-align:top;letter-spacing:0">♡</span></h1>
+<p class="intro">Of all the blessings this year has brought me, you are one of my favorites.</p>
+<button class="envelope-button" id="envelope" aria-label="Open your Christmas love letter" aria-controls="journey" aria-expanded="false"><span class="envelope" aria-hidden="true"><span class="back-note">For you, always ♡</span><span class="flap"></span><span class="envelope-front"></span><span class="envelope-bottom"></span><span class="seal">♡</span></span></button>
+<button class="open-cta" id="open" aria-controls="journey" aria-expanded="false">Open your letter</button>
+<p class="opening-tip">Sealed with love, just for you.</p>
+<p class="date">Christmas · 2026</p>
+</div>
+</section>
+<section class="journey" id="journey" hidden>
+<article class="letter" id="letter" tabindex="-1">
+<p class="eyebrow">December 25, 2026</p><h2>To {{RECIPIENT}} ♡</h2><span class="line" aria-hidden="true">― ✧ ―</span>
+<div class="poem">
+{{LOVE_LETTER}}
+</div>
+<div class="signature">Merry Christmas, beautiful.<small>With love, {{SENDER}} ♡</small></div>
+</article>
+<div class="after-letter" id="after-letter"><p>Wait… I have one more little surprise for you.</p><button class="primary" id="secret-button" aria-expanded="false" aria-controls="secret">Unwrap your little secret ♡</button></div>
+<section class="secret" id="secret" hidden tabindex="-1">
+<p class="ornament" aria-hidden="true">✧ ♡ ✧</p>
+<h2>Something hidden in the words</h2>
+<p class="hint">Eight little lines, written with you in mind.</p>
+<ol class="acrostic">
+{{HIDDEN_POEM}}
+</ol>
+<button class="primary" id="reveal" aria-expanded="false" aria-controls="name">Find the hidden message</button>
+<div class="name-reveal" id="name" aria-hidden="true">{{HIDDEN_NAME}} ♡</div>
+<p class="hint" id="name-caption" hidden>Of course, it was you all along.</p>
+</section>
+<footer class="finale" id="finale" hidden>
+<p class="ornament" aria-hidden="true">✧ ♡ ✧</p>
+<blockquote>“I have found the one whom my soul loves.”</blockquote><div class="verse">Song of Solomon 3:4</div>
+<h2>Merry Christmas, beautiful.</h2>
+<p>Whenever you need a little reminder of how special you are to me, come back here. I’m so grateful God allowed our paths to cross.</p>
+<p>With love, {{SENDER}} ♡</p>
+<a class="download" href="christmas-keepsake.png" download="To {{RECIPIENT}} - Christmas Keepsake.png">Save your Christmas keepsake</a>
+<img class="keepsake" src="christmas-keepsake.png" alt="Original illustrated purple Christmas letter for Yvanabel" loading="lazy">
+<button class="replay" id="replay">Read it all again</button>
+</footer>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
